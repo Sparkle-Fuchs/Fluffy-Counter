@@ -120,8 +120,6 @@ center_point_t2=$( cat $config_path | grep value | cut -d ';' -f19 )
 
 duration=$( cat $config_path | grep value | cut -d ';' -f21 )
 
-echo duration
-
 ### Bildgenerierung ###
 if [ -f "$image_path" ]; then
 
