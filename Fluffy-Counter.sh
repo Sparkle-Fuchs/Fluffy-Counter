@@ -15,55 +15,55 @@ fi
 ### Festlegen der Umgebung ###
 if test $1 == "--dummy"; then
 
-config_path="./config/dummy.conf"
-image_path="./banner/zodiacon_clear.jpg"
-output_path="./export/zodiacon_today.png"
-convention=$( echo $1 | cut -d '-' -f3 )
+	config_path="./config/dummy.conf"
+	image_path="./banner/zodiacon_clear.jpg"
+	output_path="./export/zodiacon_today.png"
+	convention=$( echo $1 | cut -d '-' -f3 )
 
 fi
 
 if test $1 == "--zodiacon"; then
 
-config_path="./config/zodiacon.conf"
-image_path="./banner/zodiacon_clear.jpg"
-output_path="./export/zodiacon_today.png"
-convention="Zodiacon"
+	config_path="./config/zodiacon.conf"
+	image_path="./banner/zodiacon_clear.jpg"
+	output_path="./export/zodiacon_today.png"
+	convention="Zodiacon"
 
 fi
 
 if test $1 == "--awoostria"; then
 
-config_path="./config/awoostria.conf"
-image_path="./banner/awoostria_clear.png"
-output_path="./export/awoostria_today.png"
-convention="Awoostria"
+	config_path="./config/awoostria.conf"
+	image_path="./banner/awoostria_clear.png"
+	output_path="./export/awoostria_today.png"
+	convention="Awoostria"
 
 fi
 
 if test $1 == "--purpleclouds"; then
 
-config_path="./config/purple-clouds.conf"
-image_path="./banner/purple-clouds_clear.png"
-output_path="./export/purple-clouds_today.png"
-convention="Purple Clouds"
+	config_path="./config/purple-clouds.conf"
+	image_path="./banner/purple-clouds_clear.png"
+	output_path="./export/purple-clouds_today.png"
+	convention="Purple Clouds"
 
 fi
 
 if test $1 == "--wintersembrace"; then
 
-config_path="./config/winters-embrace.conf"
-image_path="./banner/winters-embrace_clear.png"
-output_path="./export/winters-embrace_today.png"
-convention="Winters Embrace"
+	config_path="./config/winters-embrace.conf"
+	image_path="./banner/winters-embrace_clear.png"
+	output_path="./export/winters-embrace_today.png"
+	convention="Winters Embrace"
 
 fi
 
 if test $1 == "--berlinfurs"; then
 
-config_path="./config/berlinfurs-sommerfest.conf"
-image_path="./banner/berlinfurs-sommerfest_clear.jpg"
-output_path="./export/berlinfurs-sommerfest_today.png"
-convention="BerlinFurs Sommerfest"
+	config_path="./config/berlinfurs-sommerfest.conf"
+	image_path="./banner/berlinfurs-sommerfest_clear.jpg"
+	output_path="./export/berlinfurs-sommerfest_today.png"
+	convention="BerlinFurs Sommerfest"
 
 fi
 
